@@ -1,6 +1,0 @@
-# Supabase credentials
-supabase-config.js
-
-# Environment files
-.env
-.env.*
