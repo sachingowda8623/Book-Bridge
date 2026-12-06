@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBridge | Donate Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="brand" href="index.html">BookBridge</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse Books</a>
+                <a href="donate.html">Donate</a>
+                <a href="requests.html">Exchange Requests</a>
+                <a href="documents.html">Documents</a>
+                <a href="login.html">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="donate" class="info-section">
+            <div class="section-heading">
+                <p class="eyebrow">Pass a good book forward</p>
+                <h2>Donate a Book</h2>
+                <p>
+                    Share your books with the community and help someone
+                    discover their next favourite read.
+                </p>
+            </div>
+
+            <div class="donation-container">
+                <div class="login-prompt">
+                    <span>Not logged in?</span>
+                    <a href="login.html">Login now</a>
+                    <span>to donate a book.</span>
+                </div>
+
+                <form id="donation-form" class="donation-form">
+                    <h3>Book details</h3>
+
+                    <label for="donation-title">Book title</label>
+                    <input type="text" id="donation-title"
+                        placeholder="Enter the book title" required>
+
+                    <label for="donation-author">Author</label>
+                    <input type="text" id="donation-author"
+                        placeholder="Enter the author's name" required>
+
+                    <label for="donation-category">Category</label>
+                    <select id="donation-category" required>
+                        <option value="">Select category</option>
+                        <option value="Fiction">Fiction</option>
+                        <option value="Biography">Biography</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Programming">Programming</option>
+                        <option value="Science">Science</option>
+                        <option value="History">History</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="donation-condition">Book condition</label>
+                    <select id="donation-condition" required>
+                        <option value="">Select book condition</option>
+                        <option value="New">New</option>
+                        <option value="Very good">Very good</option>
+                        <option value="Good">Good</option>
+                        <option value="Fair">Fair</option>
+                    </select>
+
+                    <label for="donation-isbn">
+                        ISBN <span>(optional)</span>
+                    </label>
+                    <input type="text" id="donation-isbn"
+                        placeholder="Enter ISBN if available">
+
+                    <button type="submit" class="button">
+                        Submit Donation
+                    </button>
+
+                    <p id="donation-message" class="form-message"
+                        aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BookBridge | A Community Book Sharing Platform</p>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

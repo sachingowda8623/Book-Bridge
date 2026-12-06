@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookBridge | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="brand" href="index.html">BookBridge</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="browse.html">Browse Books</a>
+                <a href="donate.html">Donate</a>
+                <a href="requests.html">Exchange Requests</a>
+                <a href="documents.html">Documents</a>
+                <a href="login.html">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="auth-section" class="info-section">
+            <div class="auth-card">
+                <div class="auth-card-heading">
+                    <p class="eyebrow">Your BookBridge account</p>
+                    <h2>Login or Register</h2>
+                    <p>Sign in to donate books and manage your activity.</p>
+                </div>
+
+                <form id="auth-form">
+                    <input type="email" id="auth-email"
+                        placeholder="Email" required>
+
+                    <input type="password" id="auth-password"
+                        placeholder="Password" required>
+
+                    <button type="submit" id="login-btn">Login</button>
+
+                    <button type="button" id="register-btn">
+                        Register
+                    </button>
+                </form>
+
+                <p id="logged-in-email"></p>
+
+                <button type="button" id="logout-btn"
+                    class="button button-secondary" hidden>
+                    Logout
+                </button>
+
+                <p id="auth-message" class="form-message"
+                    aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BookBridge | A Community Book Sharing Platform</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,817 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #174c43;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #a7e8c9;
+}
+
+/* Hero section */
+.hero {
+    background-color: #e0f2e9;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1,
+.hero h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #174c43;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #23695c;
+}
+
+
+/* Books section */
+.books-section {
+    padding: 50px 8%;
+}
+
+.books-section h2,
+.info-section h2 {
+    margin-bottom: 20px;
+}
+
+#search {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font: inherit;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.book-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.book-card h3 {
+    color: #174c43;
+    margin-bottom: 12px;
+}
+
+.book-card p {
+    margin-bottom: 10px;
+}
+
+.book-card button,
+.info-section button {
+    background-color: #174c43;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.book-card button:hover,
+.info-section button:hover {
+    background-color: #23695c;
+}
+
+/* Donate section */
+.info-section {
+    background-color: #e0f2e9;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.info-section p {
+    margin-bottom: 20px;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.section-heading p {
+    margin-bottom: 20px;
+}
+
+/* Login prompt above the forms */
+.login-prompt {
+    grid-column: 1 / -1;
+    padding: 15px 20px;
+    border: 1px solid #c8e2d7;
+    border-radius: 8px;
+    background-color: #f0f8f4;
+    color: #174c43;
+}
+
+.login-prompt a {
+    color: #174c43;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.login-prompt a:hover {
+    color: #287b65;
+}
+
+/* Login and donation layout */
+.donation-container {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+    text-align: left;
+}
+
+/* Login card and donation form */
+.auth-card,
+#donation-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.auth-card h3,
+#donation-form h3 {
+    color: #174c43;
+    margin-bottom: 15px;
+}
+
+.auth-card-heading p {
+    color: #64736d;
+    margin-bottom: 15px;
+}
+
+/* Form labels and fields */
+.auth-card form,
+#donation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-card label,
+#donation-form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#donation-form label span {
+    color: #777;
+    font-weight: normal;
+}
+
+.auth-card input,
+#donation-form input,
+#donation-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    font: inherit;
+}
+
+.auth-card input:focus,
+#donation-form input:focus,
+#donation-form select:focus,
+#search:focus {
+    outline: 2px solid #a7e8c9;
+    border-color: #287b65;
+}
+
+/* Login and register buttons */
+.auth-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.auth-actions .button {
+    flex: 1;
+}
+
+.button-secondary {
+    background-color: #e6f1ec;
+    color: #174c43;
+}
+
+.button-secondary:hover {
+    background-color: #d2e7dc;
+}
+
+/* Logout button */
+#logout-btn {
+    margin-top: 10px;
+}
+
+/* Messages */
+.form-message,
+#donation-message {
+    margin-top: 15px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+
+
+#auth-message {
+    color: #174c43;
+}
+
+/* Hide elements when JavaScript sets hidden */
+[hidden] {
+    display: none !important;
+}
+
+/* Footer */
+footer {
+    background-color: #174c43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive layout for phones and tablets */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1,
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .books-section {
+        padding: 35px 20px;
+    }
+
+    .donation-container {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+    }
+
+    .login-prompt {
+        grid-column: auto;
+    }
+
+    .auth-card,
+    #donation-form {
+        padding: 22px;
+    }
+
+    .auth-actions {
+        flex-direction: column;
+    }
+
+    .auth-actions .button {
+        width: 100%;
+    }
+}
+
+button.borrowed-btn {
+    background: #e88924 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 6px;
+    padding: 10px 22px;
+    font-size: 15px;
+    cursor: not-allowed;
+    opacity: 1 !important;
+}
+
+
+.return-btn {
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.return-btn:hover {
+    background-color: #146c43;
+}
+
+
+.exchange-request-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.exchange-request-card h3 {
+    margin-bottom: 12px;
+}
+
+.exchange-status {
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.accept-exchange-btn {
+    background: #198754;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.decline-exchange-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   REQUESTS PAGE DESIGN
+================================= */
+
+.requests-page {
+    max-width: 1100px;
+    width: 90%;
+    margin: 45px auto;
+}
+
+.requests-page > .section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.request-panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.request-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.request-panel-heading h2 {
+    margin: 5px 0 8px;
+}
+
+.request-panel-heading p {
+    color: #64748b;
+}
+
+.request-icon {
+    font-size: 32px;
+    background: #f1f5f9;
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.request-list {
+    display: grid;
+    gap: 15px;
+}
+
+.request-list:empty {
+    display: none;
+}
+
+.exchange-requests {
+    margin-top: 30px;
+}
+
+.exchange-requests h3 {
+    margin-bottom: 15px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .requests-page {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .request-panel {
+        padding: 18px;
+    }
+
+    .request-panel-heading {
+        align-items: flex-start;
+    }
+
+    .request-icon {
+        font-size: 24px;
+        padding: 10px;
+    }
+}
+
+
+/* =================================
+   SEND EXCHANGE REQUEST CARD
+================================= */
+
+.send-request-card {
+    background: #f8fafc;
+    border: 1px solid #dbe4f0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.send-request-heading {
+    margin-bottom: 22px;
+}
+
+.send-request-heading h3 {
+    font-size: 21px;
+    margin: 6px 0;
+    color: #1e293b;
+}
+
+.send-request-heading p:not(.eyebrow) {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.send-request-card .donation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.send-request-card label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.send-request-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.send-request-button {
+    margin-top: 10px;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .send-request-card {
+        padding: 17px;
+    }
+}
+/* Borrower return button */
+.request-card .return-btn {
+    display: inline-block;
+    background-color: #176b55;
+    color: #ffffff !important;
+    font-size: 14px !important;
+    font-weight: 600;
+    padding: 11px 20px;
+    min-width: 130px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.request-card .return-btn:hover {
+    background-color: #105440;
+}
+
+.delete-book-btn {
+    display: inline-block;
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 8px 5px;
+}
+
+.delete-book-btn:hover {
+    background-color: #b02a37;
+}
+
+
+/* =========================================
+   BOOKBRIDGE REQUESTS DASHBOARD
+========================================= */
+
+.requests-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.requests-page .section-heading {
+    margin-bottom: 35px;
+}
+
+.request-panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.request-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.request-panel-heading h2 {
+    margin: 5px 0;
+    font-size: 21px;
+}
+
+.request-panel-heading p {
+    color: #64748b;
+    margin: 5px 0;
+}
+
+.request-icon {
+    font-size: 30px;
+    background: #f1f5f9;
+    padding: 13px;
+    border-radius: 12px;
+}
+
+.request-panel .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* SECTION COLOURS */
+
+.borrow-panel {
+    border-top: 4px solid #3b82f6;
+}
+
+.handover-panel {
+    border-top: 4px solid #8b5cf6;
+}
+
+.return-panel {
+    border-top: 4px solid #f97316;
+}
+
+.my-books-panel {
+    border-top: 4px solid #16a34a;
+}
+
+.exchange-panel {
+    border-top: 4px solid #0d9488;
+}
+
+/* REQUEST CARDS */
+
+.request-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.request-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.06);
+}
+
+.request-card h3 {
+    margin: 0 0 10px;
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.request-card p {
+    color: #64748b;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+/* COLOUR-CODED ACTION BUTTONS */
+
+.borrow-panel .request-card .button {
+    background: #2563eb;
+    color: white;
+}
+
+.handover-panel .request-card .button {
+    background: #7c3aed;
+    color: white;
+}
+
+.return-panel .request-card .button {
+    background: #ea580c;
+    color: white;
+}
+
+.my-books-panel .request-card .button {
+    background: #15803d;
+    color: white;
+}
+
+.request-card .button {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 17px;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.request-card .button:hover {
+    filter: brightness(0.9);
+}
+
+/* EXCHANGE FORM CARD */
+
+.send-request-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.send-request-heading {
+    margin-bottom: 20px;
+}
+
+.send-request-heading h3 {
+    margin: 5px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .requests-page {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .request-panel {
+        padding: 17px;
+    }
+
+    .request-panel-heading h2 {
+        font-size: 18px;
+    }
+
+    .request-icon {
+        font-size: 23px;
+        padding: 10px;
+    }
+
+    .request-card {
+        padding: 14px;
+    }
+}
+/* Borrowed book button - Orange */
+.borrowed-btn {
+    background-color: #f97316;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* Your own donated book */
+.own-book-btn {
+    background-color: #64748b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+.own-book-btn {
+    background-color: #64748b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: not-allowed;
+    opacity: 0.8;
+    pointer-events: none;
+}
