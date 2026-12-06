@@ -1,0 +1,6 @@
+# Supabase credentials
+
+
+# Environment files
+.env
+.env.*
